@@ -1,0 +1,139 @@
+
+> temp-app@0.1.0 dev /app
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 562ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+○ Compiling / ...
+ GET / 200 in 5.1s (next.js: 4.7s, application-code: 372ms)
+⨯ ./src/app/page.tsx:8:1
+Module not found: Can't resolve '@gsap/react'
+  [90m 6 |[0m [36mimport[0m [33mHeroImage[0m [36mfrom[0m [32m"@/components/HeroImage"[0m;
+  [90m 7 |[0m [36mimport[0m gsap [36mfrom[0m [32m"gsap"[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { useGSAP } [36mfrom[0m [32m"@gsap/react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m
+  [90m10 |[0m gsap.registerPlugin(useGSAP);
+  [90m11 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:8:1
+Module not found: Can't resolve '@gsap/react'
+  [90m 6 |[0m [36mimport[0m [33mHeroImage[0m [36mfrom[0m [32m"@/components/HeroImage"[0m;
+  [90m 7 |[0m [36mimport[0m gsap [36mfrom[0m [32m"gsap"[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { useGSAP } [36mfrom[0m [32m"@gsap/react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m
+  [90m10 |[0m gsap.registerPlugin(useGSAP);
+  [90m11 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:8:1
+Module not found: Can't resolve '@gsap/react'
+  [90m 6 |[0m [36mimport[0m [33mHeroImage[0m [36mfrom[0m [32m"@/components/HeroImage"[0m;
+  [90m 7 |[0m [36mimport[0m gsap [36mfrom[0m [32m"gsap"[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { useGSAP } [36mfrom[0m [32m"@gsap/react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m
+  [90m10 |[0m gsap.registerPlugin(useGSAP);
+  [90m11 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:8:1
+Module not found: Can't resolve '@gsap/react'
+  [90m 6 |[0m [36mimport[0m [33mHeroImage[0m [36mfrom[0m [32m"@/components/HeroImage"[0m;
+  [90m 7 |[0m [36mimport[0m gsap [36mfrom[0m [32m"gsap"[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { useGSAP } [36mfrom[0m [32m"@gsap/react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m
+  [90m10 |[0m gsap.registerPlugin(useGSAP);
+  [90m11 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:8:1
+Module not found: Can't resolve '@gsap/react'
+  [90m 6 |[0m [36mimport[0m [33mHeroImage[0m [36mfrom[0m [32m"@/components/HeroImage"[0m;
+  [90m 7 |[0m [36mimport[0m gsap [36mfrom[0m [32m"gsap"[0m;
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { useGSAP } [36mfrom[0m [32m"@gsap/react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m
+  [90m10 |[0m gsap.registerPlugin(useGSAP);
+  [90m11 |[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ GET / 500 in 1503ms (next.js: 1289ms, application-code: 214ms)
+✓ Compiled in 174ms
+ GET / 200 in 525ms (next.js: 69ms, application-code: 456ms)
