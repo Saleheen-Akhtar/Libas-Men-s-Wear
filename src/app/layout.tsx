@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Anton, Roboto_Mono } from "next/font/google";
 import "./globals.css";
+import LenisProvider from "../components/LenisProvider";
+import Preloader from "../components/Preloader";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
   subsets: ["latin"],
+  style: ["normal", "italic"],
 });
 
 const anton = Anton({
@@ -20,7 +23,7 @@ const robotoMono = Roboto_Mono({
 
 export const metadata: Metadata = {
   title: "Libas Men's Wear",
-  description: "Elevate your style with crafted menswear.",
+  description: "A premium menswear destination.",
 };
 
 export default function RootLayout({
@@ -30,8 +33,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${playfair.variable} ${anton.variable} ${robotoMono.variable} antialiased bg-brand-bg text-brand-text-primary`}>
-        {children}
+      <body
+        className={`${playfair.variable} ${anton.variable} ${robotoMono.variable} antialiased bg-brand-ivory text-brand-obsidian`}
+      >
+        <Preloader />
+        <LenisProvider>
+          {children}
+        </LenisProvider>
       </body>
     </html>
   );

@@ -1,43 +1,59 @@
-"use client";
+'use client';
 
-import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import React, { useEffect, useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 
-export default function Preloader({ onComplete }: { onComplete: () => void }) {
-  const [loading, setLoading] = useState(true);
+export default function Preloader() {
+  const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    // Simulate loading
+    // Lock body scroll while loading
+    document.body.style.overflow = 'hidden';
+
     const timer = setTimeout(() => {
-      setLoading(false);
-      setTimeout(onComplete, 1500); // Give time for exit animation
-    }, 2000);
-    return () => clearTimeout(timer);
-  }, [onComplete]);
+      setIsLoading(false);
+      document.body.style.overflow = '';
+    }, 2000); // 2 second preloader
+
+    return () => {
+      clearTimeout(timer);
+      document.body.style.overflow = '';
+    };
+  }, []);
 
   return (
     <AnimatePresence>
-      {loading && (
+      {isLoading && (
         <motion.div
           key="preloader"
-          initial={{ y: 0 }}
-          exit={{ y: "-100%" }}
-          transition={{ duration: 1.2, ease: [0.87, 0, 0.13, 1] }} // smooth, high friction curve
-          className="fixed inset-0 z-50 flex items-center justify-center bg-brand-bg"
+          initial={{ opacity: 1 }}
+          exit={{
+            opacity: 0,
+            transition: { duration: 0.8, ease: [0.76, 0, 0.24, 1] }
+          }}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-brand-obsidian"
         >
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5 }}
             className="flex flex-col items-center"
           >
-            <h1 className="font-[family-name:var(--font-playfair)] text-4xl text-brand-text-primary tracking-widest uppercase">
+            <h2 className="font-display text-4xl md:text-6xl text-brand-ivory uppercase tracking-widest">
               Libas
-            </h1>
-            <p className="font-[family-name:var(--font-roboto-mono)] text-xs text-brand-text-secondary tracking-widest mt-2 uppercase">
-              Men&apos;s Wear
-            </p>
+            </h2>
+            <div className="w-24 h-[1px] bg-brand-crimson/50 mt-4 relative overflow-hidden">
+              <motion.div
+                initial={{ x: '-100%' }}
+                animate={{ x: '100%' }}
+                transition={{
+                  duration: 1.5,
+                  ease: "easeInOut",
+                  repeat: Infinity
+                }}
+                className="absolute inset-0 w-full h-full bg-brand-crimson"
+              />
+            </div>
           </motion.div>
         </motion.div>
       )}
